@@ -37,3 +37,4 @@ On veut que tu **mettes en pratique les bases de JavaScript** :
 * Savoir écrire des **conditions** (`if`, `else`), des **boucles** (`for`, `while`), et utiliser la **récursivité** parfois.
 * Appliquer ces notions dans de petits exercices concrets.
 # Projet-JavaScript-2
+# JavaScript-Project-2
